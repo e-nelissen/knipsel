@@ -2,9 +2,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24429627.svg)](https://doi.org/10.5281/zenodo.24429627)
 
-**NL** · Met Knipsel stel je een thematisch corpus van krantenartikels samen uit exports van Belga.press (.html) en Nexis Uni (.rtf). Je filtert op zoektermen (met AND, OR, NOT, haakjes en woordgroepen), land, medium, soort publicatie en periode, kijkt per artikel de eerste alinea na, corrigeert fouten in de metadata, beslist welke artikels in je corpus komen, en schoont de tekst op door regels te verwijderen die niet bij het artikel horen, zoals "Lees ook". Knipsel wijst je ook op artikels die grotendeels dezelfde tekst delen, zoals hetzelfde persagentschapsbericht in meerdere media. Je exporteert naar Excel of csv, een tekstbestand per artikel en een verantwoording van je selectie en aanpassingen.
+**NL** · Met Knipsel stel je een thematisch corpus van krantenartikels samen uit exports van Belga.press (.html) en Nexis Uni (.docx of .rtf). Je filtert op zoektermen (met AND, OR, NOT, haakjes en woordgroepen), land, medium, soort publicatie en periode, kijkt per artikel de eerste alinea na, corrigeert fouten in de metadata, beslist welke artikels in je corpus komen, en schoont de tekst op door regels te verwijderen die niet bij het artikel horen, zoals "Lees ook". Knipsel wijst je ook op artikels die grotendeels dezelfde tekst delen, zoals hetzelfde persagentschapsbericht in meerdere media. Je exporteert naar Excel of csv, een tekstbestand per artikel en een verantwoording van je selectie en aanpassingen.
 
-**EN** · Knipsel helps you build a thematic corpus of newspaper articles from Belga.press (.html) and Nexis Uni (.rtf) exports. Filter by search terms (with AND, OR, NOT, parentheses and phrases), country, outlet, publication type and period, check each article's first paragraph, correct errors in metadata, decide which articles go into your corpus, and clean the text by removing lines that do not belong to the article, such as "Read also". Knipsel also points out articles that largely share the same text, such as the same news agency report in several outlets. Export to Excel or csv, a text file per article and an account of your selection and changes.
+**EN** · Knipsel helps you build a thematic corpus of newspaper articles from Belga.press (.html) and Nexis Uni (.docx or .rtf) exports. Filter by search terms (with AND, OR, NOT, parentheses and phrases), country, outlet, publication type and period, check each article's first paragraph, correct errors in metadata, decide which articles go into your corpus, and clean the text by removing lines that do not belong to the article, such as "Read also". Knipsel also points out articles that largely share the same text, such as the same news agency report in several outlets. Export to Excel or csv, a text file per article and an account of your selection and changes.
 
 ## Gebruik / Use
 
@@ -28,4 +28,4 @@ MIT. Knipsel is bedoeld voor wetenschappelijk onderzoek; gebruikers blijven zelf
 
 ## Citeren / Cite
 
-Nelissen, E. (2026). *Knipsel* (versie 0.11.0) [software]. Zenodo. https://doi.org/10.5281/zenodo.24429627
+Nelissen, E. (2026). *Knipsel* (versie 0.12.0) [software]. Zenodo. https://doi.org/10.5281/zenodo.24429627
